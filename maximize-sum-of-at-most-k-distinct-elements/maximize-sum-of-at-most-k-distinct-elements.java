@@ -1,0 +1,18 @@
+class Solution {
+    public int[] maxKDistinct(int[] nums, int k) {
+       Set<Integer>set=new HashSet<>();
+
+       for(int num:nums) set.add(num); 
+
+       List<Integer>list=new ArrayList<>(set);
+       list.sort(Collections.reverseOrder());
+
+       int size=Math.min(k, list.size());
+       int[] ans=new int[size];
+
+       for(int i=0;i<size;i++){
+        ans[i]=list.get(i);
+       }
+       return ans;
+    }
+}
