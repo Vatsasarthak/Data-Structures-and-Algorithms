@@ -2,8 +2,8 @@
 
 Platform: LeetCode  
 Difficulty: Medium  
-Language: Choose a type  
-Problem Link: https://leetcode.com/problems/peeking-iterator/description/  
+Language: Java  
+Problem Link: https://leetcode.com/problems/nim-game/submissions/2215412792/  
 Submitted At: 2026-12-12
 
 ---
