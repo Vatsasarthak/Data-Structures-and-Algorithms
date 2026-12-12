@@ -3,7 +3,7 @@
 Platform: LeetCode  
 Difficulty: Medium  
 Language: Choose a type  
-Problem Link: https://leetcode.com/problems/peeking-iterator/submissions/2215412356/  
+Problem Link: https://leetcode.com/problems/peeking-iterator/description/  
 Submitted At: 2026-12-12
 
 ---
