@@ -3,8 +3,8 @@
 Platform: LeetCode  
 Difficulty: Hard  
 Language: Java  
-Problem Link: https://leetcode.com/problems/count-fertile-pyramids-in-a-land/submissions/2217221612/?envType=daily-question&envId=2026-12-14  
-Submitted At: 2026-12-14
+Problem Link: https://leetcode.com/problems/count-fertile-pyramids-in-a-land/submissions/2217368101/  
+Submitted At: 2026-12-15
 
 ---
 
