@@ -3,7 +3,7 @@
 Platform: LeetCode  
 Difficulty: Easy  
 Language: Java  
-Problem Link: https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/submissions/2217812578/  
+Problem Link: https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/submissions/2217813200/  
 Submitted At: 2026-12-15
 
 ---
