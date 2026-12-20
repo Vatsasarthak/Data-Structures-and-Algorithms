@@ -3,7 +3,7 @@
 Platform: LeetCode  
 Difficulty: Medium  
 Language: Java  
-Problem Link: https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2164496343/?envType=daily-question&envId=2026-12-20  
+Problem Link: https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2221374829/?envType=daily-question&envId=2026-12-20  
 Submitted At: 2026-12-20
 
 ---
