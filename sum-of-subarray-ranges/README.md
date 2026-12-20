@@ -2,9 +2,9 @@
 
 Platform: LeetCode  
 Difficulty: Medium  
-Language: Choose a type  
-Problem Link: https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2164496343/  
-Submitted At: 2026-10-06
+Language: Java  
+Problem Link: https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2164496343/?envType=daily-question&envId=2026-12-20  
+Submitted At: 2026-12-20
 
 ---
 
@@ -17,7 +17,7 @@ Submitted At: 2026-10-06
 <p>A subarray is a contiguous <strong>non-empty</strong> sequence of elements within an array.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""></span></span><strong class="example">Example 1:</strong></p>
 
 <pre><strong>Input:</strong> nums = [1,2,3]
 <strong>Output:</strong> 4
