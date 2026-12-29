@@ -2,9 +2,9 @@
 
 Platform: LeetCode  
 Difficulty: Medium  
-Language: Choose a type  
-Problem Link: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2044571661/  
-Submitted At: 2026-06-24
+Language: Java  
+Problem Link: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2227171584/?envType=daily-question&envId=2026-12-28  
+Submitted At: 2026-12-29
 
 ---
 
@@ -26,7 +26,7 @@ Submitted At: 2026-06-24
 <p>Return the minimum number of additional bulbs required to make <strong>every</strong> position on the road visible.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""></span></span><strong class="example">Example 1:</strong></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">lights = [0,0,0,0]</span></p>
