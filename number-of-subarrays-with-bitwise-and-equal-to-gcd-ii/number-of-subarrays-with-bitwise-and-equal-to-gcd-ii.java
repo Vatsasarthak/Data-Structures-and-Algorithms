@@ -1,43 +1,39 @@
-queriesToProcess.sort(Comparator.comparingInt(Query::end));
+IndexedGcdAnd lastCurrent = currentStates.getLast();
 
+                if(lastCurrent.gcd() == gcd && lastCurrent.bitwiseAnd() == bitwiseAnd) {
+                    currentStates.removeLast();
+                    currentStates.add(new IndexedGcdAnd(gcd, bitwiseAnd, state.start(), lastCurrent.end()));
+                } else {
+                    currentStates.add(new IndexedGcdAnd(gcd, bitwiseAnd, state.start(), state.end()));
+                }
+            }
+
+  
+
+            for(IndexedGcdAnd state: currentStates) {
+                if(state.gcd() == state.bitwiseAnd()) {
+                    int l = state.start() + 1;
+                    int r = state.end() + 1;
+
+                    update(bit1, l, 1);
+                    update(bit1, r + 1, -1);
+
+                    update(bit2, l, (l - 1) * 1);
+                    update(bit2, r + 1, -1 * r);
+                }
+            }
+
+            while(q < queriesToProcess.size() && queriesToProcess.get(q).end() <= i) {
+                int l = queriesToProcess.get(q).start();
+                int r = queriesToProcess.get(q).end();
+                answers[queriesToProcess.get(q).index()] = prefSum(bit1, bit2, r + 1) - prefSum(bit1, bit2, l);
+                q ++;
+            }
+
+            states = currentStates;
         }
-        for(int i = 0; i < queries.length; i ++) {
-            queriesToProcess.add(new Query(queries[i][1], queries[i][0], i));
 
-        List<Query> queriesToProcess = new ArrayList<>();
-    public long[] countSubarrays(int[] nums, int[][] queries) {
-
-
+        return answers;
+        
     }
-        return query(b1, index) * index - query(b2, index);
-    long prefSum(long[] b1, long b2[], int index) {
-    }
-
-        }
-        return sum;
-            index -= index & (-index);
-            sum += bit[index];
-        while(index > 0) {
-        long sum = 0;
-
-    long query(long[] bit, int index) {
-    }
-        }
-            index += index & (-index);
-            bit[index] += val;
-        while(index < n) {
-
-    void update(long [] bit, int index, int val) {
-        int n = bit.length;
-    }
-        return Math.abs(a);
-        }
-            a = temp;
-            int temp = b;
-            b = a % b;
-    public static int computeGCD(int a, int b) {
-        while (b != 0) {
-    record IndexedGcdAnd(int gcd, int bitwiseAnd, int start, int end) {}
-
-class Solution {
-    record Query(int end, int start, int index) {}
+}
