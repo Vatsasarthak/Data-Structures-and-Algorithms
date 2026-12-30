@@ -3,8 +3,8 @@
 Platform: LeetCode  
 Difficulty: Hard  
 Language: Java  
-Problem Link: https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii/submissions/2226266552/  
-Submitted At: 2026-12-28
+Problem Link: https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii/description/  
+Submitted At: 2026-12-30
 
 ---
 
@@ -19,7 +19,7 @@ Submitted At: 2026-12-28
 <p>Two subarrays are <strong>different</strong> if they start or end at different indices.</p>
 
 <p>&nbsp;</p>
-<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""></span></span><strong class="example">Example 1:</strong></p>
+<p><strong class="example">Example 1:</strong></p>
 
 <div class="example-block">
 <p><strong>Input:</strong> <span class="example-io">nums = [2,6,3], queries = [[0,2],[1,2],[0,1]]</span></p>
